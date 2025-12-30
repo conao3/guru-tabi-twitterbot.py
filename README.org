@@ -4,8 +4,6 @@
 [[https://github.com/conao3/guru-tabi-twitterbot.py][https://raw.githubusercontent.com/conao3/files/master/blob/headers/png/guru-tabi-twitterbot.py.png]]
 [[https://github.com/conao3/guru-tabi-twitterbot.py/blob/master/LICENSE][https://img.shields.io/github/license/conao3/guru-tabi-twitterbot.py.svg?style=flat-square]]
 [[https://github.com/conao3/guru-tabi-twitterbot.py/releases][https://img.shields.io/github/tag/conao3/guru-tabi-twitterbot.py.svg?style=flat-square]]
-[[https://travis-ci.org/conao3/guru-tabi-twitterbot.py][https://img.shields.io/travis/conao3/guru-tabi-twitterbot.py/master.svg?style=flat-square]]
-[[https://app.codacy.com/project/conao3/guru-tabi-twitterbot.py/dashboard][https://img.shields.io/codacy/grade/8e7951b1d726402e9fe338c51e39cd43.svg?logo=codacy&style=flat-square]]
 [[https://www.patreon.com/conao3][https://img.shields.io/badge/patreon-become%20a%20patron-orange.svg?logo=patreon&style=flat-square]]
 [[https://twitter.com/conao_3][https://img.shields.io/badge/twitter-@conao__3-blue.svg?logo=twitter&style=flat-square]]
 [[https://join.slack.com/t/conao3-support/shared_invite/enQtNjUzMDMxODcyMjE1LTA4ZGRmOWYwZWE3NmE5NTkyZjk3M2JhYzU2ZmRkMzdiMDdlYTQ0ODMyM2ExOGY0OTkzMzZiMTNmZjJjY2I5NTM][https://img.shields.io/badge/chat-on_slack-blue.svg?logo=slack&style=flat-square]]
@@ -20,31 +18,35 @@
   - [[#contribution][Contribution]]
   - [[#license][License]]
   - [[#author][Author]]
-  - [[#contributors][Contributors]]
 
 * Description
-guru-tabi twitter-bot
+A Twitter bot for guru-tabi, built with Python.
 
 * Install
+Clone this repository and install dependencies:
+
+#+begin_src shell
+git clone https://github.com/conao3/guru-tabi-twitterbot.py.git
+cd guru-tabi-twitterbot.py
+pip install -r requirements.txt
+#+end_src
 
 * Usage
+Configure your Twitter API credentials and run the bot according to your deployment preferences.
 
 * Information
 ** Donation
-I love OSS and I am dreaming of working on it as *full-time* job.
-
-*With your support*, I will be able to spend more time at OSS!
+If you find this project useful, please consider supporting my open source work.
 
 [[https://www.patreon.com/conao3][https://c5.patreon.com/external/logo/become_a_patron_button.png]]
 
 ** Community
-All feedback and suggestions are welcome!
+Feedback and suggestions are always welcome.
 
-You can use github issues, but you can also use [[https://join.slack.com/t/conao3-support/shared_invite/enQtNjUzMDMxODcyMjE1LTA4ZGRmOWYwZWE3NmE5NTkyZjk3M2JhYzU2ZmRkMzdiMDdlYTQ0ODMyM2ExOGY0OTkzMzZiMTNmZjJjY2I5NTM][Slack]]
-if you want a more casual conversation.
+Feel free to open an issue on GitHub, or join our [[https://join.slack.com/t/conao3-support/shared_invite/enQtNjUzMDMxODcyMjE1LTA4ZGRmOWYwZWE3NmE5NTkyZjk3M2JhYzU2ZmRkMzdiMDdlYTQ0ODMyM2ExOGY0OTkzMzZiMTNmZjJjY2I5NTM][Slack community]] for more casual discussion.
 
 ** Contribution
-Feel free to send PR!
+Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
 
 ** License
 #+begin_example
@@ -55,6 +57,3 @@ Feel free to send PR!
 
 ** Author
 - Naoya Yamashita ([[https://github.com/conao3][conao3]])
-
-** Contributors
-- Not yet... Now send PR and add your name!!
