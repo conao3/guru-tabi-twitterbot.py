@@ -1,12 +1,15 @@
 #+author: conao3
 #+date: <2018-10-25 Thu>
 
-[[https://github.com/conao3/guru-tabi-twitterbot.py][https://raw.githubusercontent.com/conao3/files/master/blob/headers/png/guru-tabi-twitterbot.py.png]]
-[[https://github.com/conao3/guru-tabi-twitterbot.py/blob/master/LICENSE][https://img.shields.io/github/license/conao3/guru-tabi-twitterbot.py.svg?style=flat-square]]
-[[https://github.com/conao3/guru-tabi-twitterbot.py/releases][https://img.shields.io/github/tag/conao3/guru-tabi-twitterbot.py.svg?style=flat-square]]
-[[https://www.patreon.com/conao3][https://img.shields.io/badge/patreon-become%20a%20patron-orange.svg?logo=patreon&style=flat-square]]
-[[https://twitter.com/conao_3][https://img.shields.io/badge/twitter-@conao__3-blue.svg?logo=twitter&style=flat-square]]
-[[https://join.slack.com/t/conao3-support/shared_invite/enQtNjUzMDMxODcyMjE1LTA4ZGRmOWYwZWE3NmE5NTkyZjk3M2JhYzU2ZmRkMzdiMDdlYTQ0ODMyM2ExOGY0OTkzMzZiMTNmZjJjY2I5NTM][https://img.shields.io/badge/chat-on_slack-blue.svg?logo=slack&style=flat-square]]
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="guru-tabi-twitterbot.py: Guru-tabi twitter bot" width="880"></p>
+
+#+html: <p align="center"><strong>Guru-tabi twitter bot</strong></p>
+
+#+html: <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/guru-tabi-twitterbot.py" alt="License"></a> <a href="https://github.com/conao3/guru-tabi-twitterbot.py/stargazers"><img src="https://img.shields.io/github/stars/conao3/guru-tabi-twitterbot.py?style=flat" alt="GitHub stars"></a></p>
+
+#+html: <p align="center"><a href="#description">Description</a> | <a href="#install">Install</a> | <a href="#usage">Usage</a> | <a href="#information">Information</a></p>
+
+#+html: <h1>guru-tabi-twitterbot.py</h1>
 
 * Table of Contents
 - [[#description][Description]]
