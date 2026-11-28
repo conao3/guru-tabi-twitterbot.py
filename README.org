@@ -1,9 +1,9 @@
 #+author: conao3
 #+date: <2018-10-25 Thu>
 
-#+html: <p align="center"><img src="docs/assets/banner.png" alt="guru-tabi-twitterbot.py: Guru-tabi twitter bot" width="880"></p>
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="guru-tabi-twitterbot.py: Builds an RSS feed of Gurutabi travel articles for a Twitter bot" width="880"></p>
 
-#+html: <p align="center"><strong>Guru-tabi twitter bot</strong></p>
+#+html: <p align="center"><strong>Builds an RSS feed of Gurutabi travel articles for a Twitter bot</strong></p>
 
 #+html: <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/guru-tabi-twitterbot.py" alt="License"></a> <a href="https://github.com/conao3/guru-tabi-twitterbot.py/stargazers"><img src="https://img.shields.io/github/stars/conao3/guru-tabi-twitterbot.py?style=flat" alt="GitHub stars"></a></p>
 
