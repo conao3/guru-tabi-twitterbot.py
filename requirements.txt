@@ -1,0 +1,2 @@
+# Optional dependency, only for --post-twitter. Feed generation and tests use the standard library.
+twitter==1.19.6

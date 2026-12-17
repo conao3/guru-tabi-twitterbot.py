@@ -23,19 +23,37 @@
   - [[#author][Author]]
 
 * Description
-A Twitter bot for guru-tabi, built with Python.
+Generate an RSS feed of Gurutabi travel articles, and optionally publish newly
+seen articles through the legacy Twitter API.
 
 * Install
-Clone this repository and install dependencies:
-
-#+begin_src shell
-git clone https://github.com/conao3/guru-tabi-twitterbot.py.git
-cd guru-tabi-twitterbot.py
-pip install -r requirements.txt
-#+end_src
+Clone the repository and use Python 3.11 or newer. Feed generation and the
+offline test suite require no third-party packages.
 
 * Usage
-Configure your Twitter API credentials and run the bot according to your deployment preferences.
+#+begin_src shell
+python3 guru_tabi.py --help
+python3 guru_tabi.py --output-dir . --timeout 15
+#+end_src
+
+The output directory must exist. By default the program writes =data.csv= and
+=rss.xml=, and saves images from new articles under =img/=. The original CSV
+columns and numeric article IDs are preserved so existing history can be
+reused. A failed listing fetch or invalid listing leaves the existing feed and
+history in place. Each output file is written before replacing its old copy.
+
+Posting is off by default. To retain the legacy posting behavior, explicitly
+select =--post-twitter=, install the optional dependency with
+=python3 -m pip install -r requirements.txt=, and provide
+=TWITTER_ACCESS_TOKEN=, =TWITTER_ACCESS_TOKEN_SECRET=, =TWITTER_CONSUMER_KEY=,
+and =TWITTER_CONSUMER_SECRET= via your deployment's secret store. The legacy
+client is unmaintained and requires access to the corresponding Twitter API
+endpoints. No
+interactive authorization is started. Use a separate output directory if you
+want a feed-only run to leave your posting history unchanged.
+
+Run =make check= for offline syntax and unit tests. No API credentials or
+live endpoints are used by the tests.
 
 * Information
 ** Donation
